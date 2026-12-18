@@ -3,12 +3,11 @@ layout: default
 ---
 <article itemscope itemtype="http://schema.org/BlogPosting">
 
+  <h1>{{ post.title | escape }}</h1>
+  
   <div itemprop="articleBody">
     {{ content }}
   </div>
 
-  <footer class="site-footer">
-    <span class="site-footer-credits">Return to <a href="{{ site.url }}">homepage</a>.</span>
-  </footer>
-
+  <p><a Return to <a href="{{ site.url }}">homepage</a>.</p>
 </article>
