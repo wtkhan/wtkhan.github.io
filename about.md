@@ -13,14 +13,10 @@ This site is called 'Dirty Chai' because, like its owner, the name sounds Indian
 
 Thanks for visiting!
 
-### Colophon
-
-* Site deployment and styling: [GitHub Pages](https://pages.github.com/) + [Cayman theme](https://github.com/pages-themes/cayman)
-* Editing code and prose: [VS Code](https://code.visualstudio.com/)
-* Drafting notes and scheduling tasks: [Logseq](https://logseq.com) + Incremental Blocks [plugin](https://github.com/mochar/logseq-incremental-blocks)
-
 ## About Wahid Khan
 
 <img src="https://dirtychai.net/images/2024-wahid-at-san-diego.jpg" width=449>
 
-I enjoy working as a data scientist at [Doximity](https://doximity.com), a professional networking platform for clinicians. Before this, I trained in economics and worked in public policy analysis. If interested, my [resume](https://dirtychai.net/images/resume-wahid-khan-data-scientist.pdf) has professional details. My opinions on this blog don't reflect my employers' views.
+I enjoy working as a data scientist at [Doximity](https://doximity.com), a professional networking platform for clinicians. Before this, I trained in economics and worked in public policy analysis. 
+
+My opinions on this blog don't reflect my employers' views.
