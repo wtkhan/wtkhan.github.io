@@ -1,3 +1,18 @@
+/* Typography: Helvetica everywhere, on desktop as well as iOS.
+   Slate's stacks ('Myriad Pro', Calibri, 'Lucida Grande', ...) only
+   fall back to Helvetica where those fonts are absent (iOS); on macOS
+   they resolve to Myriad/Lucida instead. custom.css is loaded after
+   the theme's style.css in _layouts/default.html, so these rules
+   override body, headings, and table headers. Code/pre keep Slate's
+   monospace stack. Helvetica Neue first (macOS/iOS), then Helvetica,
+   with Arial/sans-serif for platforms that have neither. */
+body,
+h1, h2, h3, h4, h5, h6,
+th,
+.site-page-links a {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
 /* Site title link (non-home pages): identical to the title, no link styling */
 .site-title-link,
 .site-title-link:link,
@@ -11,6 +26,16 @@
 /* About / Contact links under the header title & description:
    same font and color as the site title/description, underlined,
    10% smaller than the subhead (24px * 0.9) */
+.site-page-links {
+  display: inline-flex;
+  /* Previously the links were inline <a> elements separated only by a
+     single whitespace character -- one space advance, 0.278em in
+     Helvetica/Helvetica Neue (~6px at 21.6px). Widened by 15%:
+     0.278em * 1.15 = 0.32em (~6.9px). Using a flex gap keeps the
+     links on one line and makes the spacing explicit/scalable. */
+  gap: 0.32em;
+}
+
 .site-page-links a {
   color: #fff;
   font-size: 21.6px;
