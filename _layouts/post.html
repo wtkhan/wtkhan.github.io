@@ -4,7 +4,7 @@ layout: default
 <article itemscope itemtype="http://schema.org/BlogPosting">
   
   <div itemprop="articleBody">
-    <h1>{{ title }}</h1>
+    <h1 itemprop="name headline">{{ page.title | escape }}</h1>
     
     {{ content }}
   </div>
