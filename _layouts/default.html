@@ -26,12 +26,15 @@
           {% else %}
             <h1 id="project_title"><a href="{{ '/' | relative_url }}" class="site-title-link">{{ site.title | default: site.github.repository_name }}</a></h1>
           {% endif %}
-          {% unless page.layout == 'home' %}
+          {% if page.layout == 'home' or page.ref == 'about' or page.ref == 'contact' %}
           <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
-          {% endunless %}
+          {% endif %}
 
           <nav class="site-page-links">
-            {% assign page_links = site.header_page_refs | default: site.pages | sort: "order" | map: "ref" %}
+            {% assign page_links = site.header_page_refs %}
+            {% if page_links == nil %}
+              {% assign page_links = site.pages | sort: "order" | map: "ref" | uniq %}
+            {% endif %}
             {% for ref in page_links %}
               {% assign my_page = site.pages | where: "ref", ref | first %}
               {% if my_page.title %}
