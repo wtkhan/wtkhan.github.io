@@ -2,7 +2,6 @@
 layout: post
 title: "Commentary on 'Could Savannah be the next San Jose? The Downstream Effects of Large Language Models'"
 summary: "Nobody knows for sure what LLMs are going to do to the demand for college-educated labor. One study uses the effects of globalization on American factory workers as a guide."
-description: " "
 ---
 
 I discovered this [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4874104) by Scott Abrahams and Frank S. Levy, via a [Times article](https://www.nytimes.com/2024/12/26/technology/ai-economy-workers.html) from a week ago.

@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Tom MacWright on not using Copilot"
-summary: "A reminder about human nature in the AI loop"
-description: " "
+summary: "A reminder about human nature in the AI loop."
 ---
 
 From Tom MacWright's blog [post](https://macwright.com/2024/11/20/not-using-copilot):

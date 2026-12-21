@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "French-inspired rice pudding with a quick rose-raspberry compote"
-summary: "A dessert for Christmas Eve dinners"
-description: " "
+summary: "A dessert for Christmas Eve dinners."
 ---
 
 I love *riz au lait* for its decadent custard base. Adding egg yolks, heavy cream and butter transforms a lean journeyman pudding into a paunchy contented retiree. A custard base makes a rice pudding more of an ice cream, allowing for an exploration of familiar accompaniments beyond seasoning.
