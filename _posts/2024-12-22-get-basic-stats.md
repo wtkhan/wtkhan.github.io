@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Get basic statistics from a large spreadsheet in under five minutes"
-summary: "Drunk on the power of analytical databases"
-description: " "
+summary: "Drunk on the power of analytical databases."
 ---
 
 I am always on the lookout for command-line tools that can get me from a raw data download to some basic numbers as quickly as possible. With [DuckDB](https://duckdb.org/docs/api/cli/overview.html) and its [aggregate functions](https://duckdb.org/docs/sql/functions/aggregates.html), I may have found my new default flow.

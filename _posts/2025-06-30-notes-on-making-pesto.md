@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Notes on making pesto"
-summary: "I spent a hot summer weekend indoors making pesto. Learn from my mistakes"
-description: "I spent a hot summer weekend indoors making pesto. Learn from my mistakes"
+summary: "I spent a hot summer weekend indoors making pesto. Learn from my mistakes."
 ---
 
 * It's _extremely_ unfortunate that pesto made with a mortar and pestle tastes better than pesto made in a food processor or blender. Appliances are great for preparing large batches and are easy to throw in a dishwasher. But where the pesto from a blender is a delicious dressing or sauce, the herbaceous purée that's been ground in a mortar is, as [this chef describes it](https://youtu.be/EFv5ZmztvSI?t=154), a delightful _piccolo crema_.

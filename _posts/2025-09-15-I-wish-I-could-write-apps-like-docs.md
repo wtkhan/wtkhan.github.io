@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "I wish I could write apps the way I write docs"
-summary: "I wrote out this fantasy and got sad at the implications"
+summary: "I wrote out this fantasy and got sad at the implications."
 ---
 
 **UPDATE (Oct 2025)**: Since publishing this post, I came across Alan Kay and team's government-funded project ([docs](https://tinlizzie.org/VPRIPapers/tr2012001_steps.pdf)) to reinvent software development. The final project report discusses their proofs of concept for an integrated suite of applications with fewer and more expressive lines of code. They describe the suite as follows:
