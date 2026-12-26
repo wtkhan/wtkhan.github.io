@@ -26,9 +26,7 @@
           {% else %}
             <h1 id="project_title"><a href="{{ '/' | relative_url }}" class="site-title-link">{{ site.title | default: site.github.repository_name }}</a></h1>
           {% endif %}
-          {% if page.url == '/' %}
           <h2 id="project_tagline">{{ site.description | default: site.github.project_tagline }}</h2>
-          {% endif %}
 
           <nav class="site-page-links">
             {% assign page_links = site.header_page_refs %}
