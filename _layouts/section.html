@@ -1,0 +1,28 @@
+---
+layout: default
+---
+
+<div>
+
+  {{ content }}
+
+  <ul class="post-list">
+    {% assign section_posts = site.posts | where: "section", page.section %}
+    {% if page.sort == "title" %}
+      {% assign sorted_posts = section_posts | sort: "title" %}
+    {% elsif page.sort == "path_desc" %}
+      {% assign sorted_posts = section_posts | sort: "path" | reverse %}
+    {% else %}
+      {% assign sorted_posts = section_posts %}
+    {% endif %}
+    {% for post in sorted_posts %}
+        <h3>
+          <a class="post-link" href="{{ post.url | absolute_url }}" title="{{ post.title }}">{{ post.title | escape }}</a>
+        </h3>
+
+        {{ post.summary | markdownify }}
+
+    {% endfor %}
+  </ul>
+
+</div>
