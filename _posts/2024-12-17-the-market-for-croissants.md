@@ -2,7 +2,7 @@
 layout: post
 title: "The market for croissants in Dhaka"
 summary: "Why the hell are there six bakeries within a mile of each other?"
-section: recipes
+section: essays
 ---
 
 Every time I am in Dhaka, I am surprised by the sheer density of cafes and bakeries in the posh areas. Since they all sell practically the same menu of pastries and coffee drinks at similar price points, I was stumped at how each business thinks it could attract and retain customers.
