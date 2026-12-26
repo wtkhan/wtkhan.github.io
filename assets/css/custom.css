@@ -30,10 +30,10 @@ th,
   display: inline-flex;
   /* Previously the links were inline <a> elements separated only by a
      single whitespace character -- one space advance, 0.278em in
-     Helvetica/Helvetica Neue (~6px at 21.6px). Widened by 15%:
-     0.278em * 1.15 = 0.32em (~6.9px). Using a flex gap keeps the
+     Helvetica/Helvetica Neue (~6px at 21.6px). Widened by 45%:
+     0.278em * 1.45 = 0.40em. Using a flex gap keeps the
      links on one line and makes the spacing explicit/scalable. */
-  gap: 0.32em;
+  gap: 0.40em;
 }
 
 .site-page-links a {

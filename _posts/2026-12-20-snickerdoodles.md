@@ -2,6 +2,7 @@
 layout: post
 title: "Snickerdoodles with cream cheese"
 summary: "Sugar cookies in a higher tax bracket."
+section: recipes
 ---
 
 Every Christmas, these cookies win over strong competitors like my [kladdkaka](https://dirtychai.net/2026/12/20/kladdkaka.html) and chocolate chip cookies. I am surprised each year because they are simple, even boring, in flavor and texture. Perhaps the dependability of this humble cookie reassures people in the cold and damp of winter.

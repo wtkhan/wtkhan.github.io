@@ -2,6 +2,7 @@
 layout: post
 title: "Panzanella"
 summary: "A reliable side for Thanksgiving/Christmas/big-hunk-of-meat dinners."
+section: recipes
 ---
 
 Salad in Bangladesh is pronounced _saalaad_ and made up of small cubes of cucumber, tomatoes and onion with lemon juice and salt. Sometimes we add in cut rounds of Thai chili. It's a great relish when mixed with rice and beef curry.

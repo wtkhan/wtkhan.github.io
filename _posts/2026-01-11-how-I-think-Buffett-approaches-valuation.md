@@ -2,6 +2,7 @@
 layout: post
 title: "How I think Buffett approaches valuation"
 summary: "Buffett likes to buy businesses at 10 times pretax profits when he can earn 10%+ returns for sure. I want to figure out why rather than blindly believe in magic numbers."
+section: essays
 ---
 
 The thought that motivated this essay was:

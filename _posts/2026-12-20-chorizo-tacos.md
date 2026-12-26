@@ -2,6 +2,7 @@
 layout: post
 title: "Chorizo filling for tacos"
 summary: "How do I take a break from eating porotha and beef curry? I eat tortillas and spicy Mexican beef."
+section: recipes
 ---
 
 I love the flavor of beef chorizo but the high saturated fat content and mystery meat nature of sausages terrify me. I think the real appeal of the sausage is  the animal fat provides the solvent to infuse the spices. Vegetable oil makes a decent replacement. 

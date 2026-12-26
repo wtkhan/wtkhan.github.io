@@ -2,6 +2,7 @@
 layout: post
 title: "Kladdkaka"
 summary: "This Swedish sticky chocolate cake is my go-to recipe when baking for chocolate lovers."
+section: recipes
 ---
 
 The [inspiration](https://www.youtube.com/watch?v=vuvHDBEAjqY) for this cake is a delightful Swedish creator, Frederiks [sic] Fika. My recipe below is 1.25x source for height. The payoff-to-effort ratio for this one-bowl recipe is ridiculously high. It strikes a textural balance between a fudgy brownie and a flourless chocolate cake.

@@ -2,6 +2,7 @@
 layout: post
 title: "Blueberry crisp or Cosmic Crisp crisp"
 summary: "My go-to recipe for fruit lovers."
+section: recipes
 ---
 
 I like crisps for three reasons:

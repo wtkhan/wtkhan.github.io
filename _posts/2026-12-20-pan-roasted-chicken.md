@@ -2,6 +2,7 @@
 layout: post
 title: "Pan-roasted chicken thighs, mushroom sauce, and roasted vegetables"
 summary: "Featuring a denunciation of chicken skin."
+section: recipes
 ---
 
 Cooking poultry skin is a messy pain in the ass. We need to brown it because otherwise it looks wet and insipid in the dish. The skin has moisture and when it comes contact with hot oil, it's a spitty affair. It's a barrier for salt and seasoning to permeate the meat. And if none of those convince you why skin is a bad idea, chicken skin and the globules of fat around it add unneeded cholesterol.

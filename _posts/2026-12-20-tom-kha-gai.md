@@ -2,6 +2,7 @@
 layout: post
 title: "Tom kha gai"
 summary: "Souperb."
+section: recipes
 ---
 
 Two things stand out about [Nan Thai](https://www.nanfinedining.com/menu) in Atlanta:

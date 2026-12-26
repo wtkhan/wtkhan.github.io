@@ -2,6 +2,7 @@
 layout: post
 title: "Hash brown leek gratin"
 summary: "A side dish that delivers on the promise of potatoes gratin."
+section: recipes
 ---
 
 Potatoes gratin and hot chocolate elicit feelings of betrayal in me. I imagined they were creamy and rich before I ever tasted them. What I received instead was a watery mess with the flavors struggling to make themselves felt.

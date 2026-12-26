@@ -2,6 +2,7 @@
 layout: post
 title: "I 💗 illuminated borders in Mughal manuscripts"
 summary: "One thousand words on a man's love of jewel tones."
+section: essays
 ---
 
 I love to gaze at the borders of the pages of Mughal albums. Some times they are more interesting than the work they contain. The borders are made with ink, gold, and watercolor media like gouache.

@@ -2,6 +2,7 @@
 layout: post
 title: "Writing my first web app"
 summary: "I used GPT-OSS to write a small app for a real need and I liked it!"
+section: essays
 ---
 
 Nate Silver wrote a [post](https://www.natesilver.net/p/how-soon-should-you-arrive-at-the-airport) describing his heuristics for calculating when to leave for the aiport. Here's the key quote explaining his motivation, but be sure to check out his full post:
