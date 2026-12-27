@@ -5,7 +5,7 @@ summary: "A description of my favorite subgenre of FoodTube."
 section: essays
 ---
 
-I love watching old men cook on YouTube. Perhaps the most popular guys of this genre are Marco Pierre White and Jacques Pépin. There's a studied carelessness to the cooking that is entertaining and edifying. And I will confess: these men are aspirations. If I can cook and generally live like them when I reach their age, I _think_ I'd be happy with how things turned out in between now and then.
+I love watching old men cook on YouTube. Perhaps the most popular guys of this genre are Marco Pierre White and Jacques Pépin. There's a [studied carelessness](https://en.wikipedia.org/wiki/Sprezzatura) to the cooking that is entertaining and edifying. And I will confess: these men are aspirations. If I can cook and generally live like them when I reach their age, I _think_ I'd be happy with how things turned out in between now and then.
 
 The recipes are uninvolved and use ingredients that are easily available. The flavors are simple, the food is fatty and filling. The men cooking these recipes are slow to move but appear comfortable on camera. They talk to the camera like the audience is a single person standing by them in their home kitchen.
 

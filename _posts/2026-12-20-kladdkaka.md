@@ -14,19 +14,20 @@ Pulling the cake out at 20 minutes will leave the center gooey, which is nice an
 ## Ingredients
 
 - 250g unsalted butter
-- 4 eggs at room temperature
-- 110g flour
-- 10g vanilla paste
+- 3g salt
 - 210g caster sugar
 - 120g monkfruit sweetener
+- 4 eggs, room temperature
 - 80g cocoa powder
-- 3g salt
+- 10g vanilla bean paste
+- 110g flour
 
 ## Steps
 
-- Line a 9-inch round baking tin with parchment. Butter sides of tin and dust with cocoa powder
-- Melt butter. Mix in salt and caster sugar. Mix in one egg at a time. Mix cocoa powder
-- Fold in flour
-- Preheat oven to 350F
-- Bake for 20 mins
-- Cool for a bit, then wrap in cling film and freeze to stop cooking the center
+1. Line a 9-inch round baking tin with parchment. Butter sides of tin and dust with cocoa powder.
+2. Melt butter. Mix in salt and caster sugar. Mix in one egg at a time. Mix cocoa powder. Mix vanilla paste.
+3. Fold in flour.
+4. Preheat oven to 350F.
+5. Bake for 20 mins.
+6. Cool for a bit, then wrap in cling film and freeze to stop cooking the center.
+7. Kladdkaka can be frozen for some time. Thaw it at room temperature for a few hours before serving.

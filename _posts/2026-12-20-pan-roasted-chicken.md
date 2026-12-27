@@ -20,30 +20,31 @@ I cook this dish when I feel my most [Old Man Cooking on YouTube](https://dirtyc
 ## Ingredients
 
 - 2.2lbs of skin-on air-chilled chicken thighs
+- 9g kosher salt + pinch of salt for the sauce
 - 3lbs of sweet potatoes, chopped
 - 1lb of Brussels sprouts, halved
-- 1lb mushrooms of your choice, chopped
-- 9g kosher salt + pinch of salt for the sauce
-- 3 cloves garlic, minced
 - 1/2 tbsp vegetable oil
 - 1 tbsp dried thyme
+- 1lb mushrooms of your choice, chopped
+- 3 cloves garlic, minced
 - 2 cups chicken broth
 - 2 tbsp butter
 - 2 tbsp flour
-- 4g unflavored gelatin powder, optional
+- 10g unflavored gelatin powder, optional
 - 1 tsp butter, optional
 
 ## Steps
 
-- Pull skin off of chicken and vigorously rub salt all over them. Leave them to rest
-- Place sweet potato pieces in a pot with water. Let pot come up to 150F and keep it at that temp for 40 minutes.
-- When sweet potatoes are ready, place the potatoes and Brussels sprouts on a pan lined with parchment paper. Roast them at 420F for at least 45 minutes.
-- Heat stainless steel frying pan at medium heat. When ready to cook, pour the vegetable oil on the chicken and rub it all over. Place one thigh at a time on the pan.
-- Fry chicken on each side for 3 minutes. After the sixth minute, lower the heat a bit and put a lid on the pan. Let the chicken steam and cook for 10 minutes
-- After 10 minutes, sprinkle the thyme all over the chicken. Rest chicken out of the pan.
-- Add mushroom to the hot pan without any fat on low to medium heat. The mushroom will cook and release moisture.
-- As the mushroom begins to brown, throw in the butter and garlic
-- Once the garlic cooks out, add in flour. Whisk the roux until it is lightly toasted.
-- Add chicken broth in increments to the roux. You may need to turn up the heat to continue cooking the sauce
-- If using the gelatin, take a couple of tablespoonfuls of the sauce in a bowl and mix in the gelatin powder. Let the gelatin bloom while your sauce cooks
-- After the sauce is done, move the pan off the heat. Whisk in the pat of butter and the gelatinized solution
+1. Pull skin off of chicken and vigorously rub salt all over them. Leave them to rest
+2. Place sweet potato pieces in a pot with water. Let pot come up to 150F and keep it at that temp for 40 minutes.
+3. When sweet potatoes are ready, place the potatoes and Brussels sprouts on a pan lined with parchment paper. Roast them at 420F for at least 45 minutes.
+4. Heat stainless steel frying pan at medium heat. When ready to cook, pour the vegetable oil on the chicken and rub it all over. Place one thigh at a time on the pan.
+5. Fry chicken on each side for 3 minutes. After the sixth minute, lower the heat a bit and put a lid on the pan. Let the chicken steam and cook for 10 minutes
+6. After 10 minutes, sprinkle the thyme all over the chicken. Rest chicken out of the pan.
+7. Add mushroom to the hot pan without any fat on low to medium heat. The mushroom will cook and release moisture.
+8. As the mushroom begins to brown, throw in the butter and garlic
+9. Once the garlic cooks out, add in flour. Whisk the roux until it is lightly toasted.
+10. Add chicken broth in increments to the roux. You may need to turn up the heat to continue cooking the sauce
+11. If using the gelatin, take a couple of tablespoonfuls of the sauce in a bowl and mix in the gelatin powder. Let the gelatin bloom while your sauce cooks
+12. After the sauce is done, move the pan off the heat. Whisk in the pat of butter and the gelatinized solution
+13. Leftovers continue to dry in the fridge, best consumed within the first three days of prep.

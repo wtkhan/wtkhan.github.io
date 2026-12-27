@@ -25,7 +25,7 @@ Recipe below is for a 8x8 Pyrex dish. Scale it 2x for a 9x13 Pyrex dish.
 - 80g Grape Nuts
 - 80g all-purpose flour
 - 40g oatmeal
-- 220g brown sugar, can substitute up to a third of this amount for monkfruit sweetener
+- 220g brown sugar, divided, can substitute up to a third of this amount for monkfruit sweetener
 - 115g melted unsalted butter
 - 6 Cosmic Crisp apples, chopped or 2lb frozen organic blueberries
 - 16g apple cider vinegar (for apples)
@@ -34,9 +34,10 @@ Recipe below is for a 8x8 Pyrex dish. Scale it 2x for a 9x13 Pyrex dish.
 
 ## Steps
 
-- Make the topping: mix Grape Nuts, flour, oatmeal and 200g of the sugar in a bowl. Pour the butter and mix until you have crumbs.
-- If making apple crisp, precook the apples on the stovetop. Sauté apples on medium heat. As they reduce and caramelize, mix in salt and the rest of the sugar. The precook will take about 30 minutes.
-- Otherwise, toss frozen blueberries with salt, coriander and the rest of the sugar
-- Preheat oven at 375F
-- Add fruit to the Pyrex dish. Sprinkle topping, resist the temptation to pat it down to the fruit
-- Bake for at least 30 minutes or until the topping achieves your desired toastiness.
+1. Make the topping: mix Grape Nuts, flour, oatmeal and 200g of the sugar in a bowl. Pour the butter and mix until you have crumbs.
+2. If making apple crisp, precook the apples on the stovetop. Sauté apples on medium heat. As they reduce and caramelize, mix in salt and the rest of the sugar. The precook will take about 30 minutes.
+3. Otherwise, toss frozen blueberries with salt, coriander and the rest of the sugar
+4. Preheat oven at 375F
+5. Add fruit to the Pyrex dish. Sprinkle topping, resist the temptation to pat it down to the fruit
+6. Bake for at least 30 minutes or until the topping achieves your desired toastiness.
+7. Let cool before serving. Crisp leftovers well in the fridge for a week or so.

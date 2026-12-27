@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Notes on making pesto"
+title: "Pesto"
 summary: "I spent a hot summer weekend indoors making pesto. Learn from my mistakes."
 section: recipes
 ---
@@ -27,30 +27,36 @@ section: recipes
 * Pesto pasta is best as a vegetarian dish. Peas and broad beans are great with pesto and add different pops of green color! In the past, I have added chicken or turkey to boost the protein content but the flavors never really melded. In fact, the discord was more pronounced as the dish lingered in the fridge. Treat leftover pesto pasta as a summer salad to be served at room temperature
 
 ## Recipe
-Recipe below for 16oz of pasta. It should be enough sauce for at least one 11-inch pizza
+
+Recipe below for 16oz of uncooked pasta. It should be enough sauce for at least one 12-inch pizza.
 
 ### Ingredients
+
 * 2-3 large cloves of peeled and chopped garlic
-* 30g of pine nuts
-* 45g of shredded Parmesan
-* 6 cups, 50-60g, of lightly packed Italian basil leaves
-* 120g of extra virgin olive oil
+* 30g pine nuts
+* 45g shredded Parmesan
+* 6 cups, 50-60g, lightly packed Italian basil leaves
+* 120g extra virgin olive oil
 * Couple tablespoons of water
 
-#### Pasta with pesto and peas
+### Steps
+
+1. In a mortar, add garlic, nuts and cheese. Grind these to a coarse paste
+2. Grind basil leaves in batches for ease of management
+3. Add water by the teaspoonful as needed to keep the mixture just slightly runny
+4. When done grinding the pesto, add a couple teaspoonfuls of olive oil to the mortar for ease of transferring it to a storage container
+5. Add the rest of the oil to the pesto in the container and give it a good stir
+
+### Pasta with pesto and peas
+
 * 1 bag (16oz) of pasta
 * 1 bag (12-14oz) of frozen green peas
 * Parmesan cheese
 * Salt
 
-### Steps
-* In a mortar, add garlic, nuts and cheese. Grind these to a coarse paste
-* Grind basil leaves in batches for ease of management
-* Add water as needed to keep the mixture just slightly runny
-* When done grinding the pesto, add a couple teaspoonfuls of olive oil to the mortar for ease of transferring it to a storage container
-* Add the rest of the oil to the pesto in the container and give it a good stir
-
 #### Pasta
-* Cook the pasta to desired doneness. Towards the last 30 second or minute of cooking, add frozen peas to the pot to quickly thaw
-* Reserve a couple tablespoons of pasta water and drain the rest from the peas and pasta
-* Mix pesto in peas and pasta. Loosen the mix with the pasta water. Add more cheese if desired. Salt dish to taste
+
+1. Cook the pasta to desired doneness and drain. Towards the last 30 second or minute of cooking, add frozen peas to the pot to quickly thaw
+2. Reserve a couple tablespoons of pasta water and drain the rest from the peas and pasta
+3. Mix pesto in peas and pasta. Loosen the mix with the pasta water. Add more cheese if desired. Salt dish to taste
+4. Refrigerate leftovers. This dish is best consumed within two meals.

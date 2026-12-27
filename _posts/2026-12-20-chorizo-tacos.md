@@ -29,9 +29,9 @@ I love the flavor of beef chorizo but the high saturated fat content and mystery
 
 ## Steps
 
-- Heat oil in a pan. Fry onions, garlic and tomatoes until they begin to brown and dry up.
-- On low heat, toast spices.
-- Mix in meat and turn up the heat. Coat it in the spices as the mixture warms up. 
-- Add in half of the vinegar and scrape any spices from the pan to prevent them from burning.
-- The meat will release water as it cooks. It is your choice on how much, if any, sauce you want at the end. I concentrate the flavors for ground meats and keep things saucy for cubed beef. For the ground meat, cook on medium to medium-high meat until it has dried out. For the cubed beef, first get it to a boil on medium heat. Then, place a lid on the pan and turn the heat down to medium-low. Braise for at least 20 minutes, stirring it halfway in.
-- At the end of the cooking, mix in the rest of the vinegar.
+1. Heat oil in a pan. Fry shallots, garlic, tomatoes and bell peppers until they begin to brown and dry up.
+2. On low heat, add the spices to the pan and toast the mixture.
+3. Mix in meat and turn up the heat. Coat it in the spices as the mixture warms up. 
+4. Add in half of the vinegar and scrape any spices from the pan to prevent them from burning.
+5. The meat will release water as it cooks. It is your choice on how much, if any, sauce you want at the end. I concentrate the flavors for ground meats and keep things saucy like a mole for cubed beef. For the ground meat, cook on medium to medium-high meat until it has dried out. For the cubed beef, first get it to a boil on medium heat. Then, place a lid on the pan and turn the heat down to medium-low. Braise for at least 20 minutes, stirring it halfway in.
+6. At the end of the cooking, mix in the rest of the vinegar.

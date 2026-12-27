@@ -21,26 +21,26 @@ To make the classic recipe at home, I had to consult the maven of Thai food on Y
 
 ## Ingredients
 
-- 3 cans of Thai coconut milk
 - 4 cups chicken stock
-- 8 oz St George's mushrooms, pulled out in thick strips 
+- Pinch of salt
+- 1 teaspoon Knorr Aaroy powder or similar chicken-flavored MSG powder
 - 1.5 lb skinless chicken breast, cut in small chunks
+- 3 cans of Thai coconut milk
 - 10 galangal slices
 - 10 Makrut lime leaves
-- 1 tablespoon chopped Thai palm sugar
-- 1 teaspoon Knorr Aaroy powder or similar chicken-flavored MSG powder
 - 3 stalks lemongrass, bruised and chopped in small pieces
 - 5 Thai chilies or dried red pepper flakes
+- 8 oz St George's mushrooms, pulled out in thick strips 
+- 1 tablespoon chopped Thai palm sugar
 - 2 tablespoon fish sauce
 - 1 tablespoon lime juice
-- Pinch of salt
 
 ## Steps
 
-- Bring chicken stock to a boil, then add the salt, Knorr, and chicken breast chunks
-- Simmer on low-to-medium heat until chicken is cooked
-- Add coconut milk, aromatics, chili/chili flakes, mushrooms, and sugar. 
-- Continue to simmer to infuse
-- Taste and add fish sauce in small increments to taste
-- Turn off the heat and let it stand
-- Before serving, add the lime juice in small increments to taste
+1. Bring chicken stock to a boil, then add the salt, Knorr, and chicken breast chunks
+2. Simmer on low-to-medium heat until chicken is cooked
+3. Add coconut milk, aromatics, chili/chili flakes, mushrooms, and sugar. 
+4. Continue to simmer to infuse. 
+5. Taste and add fish sauce in small increments to taste. 
+6. Turn off the heat and let it stand. 
+7. Before serving, add the lime juice in small increments to taste. 

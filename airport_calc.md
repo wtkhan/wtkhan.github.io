@@ -269,7 +269,7 @@ function runTests() {
 window.addEventListener('load', runTests);
 </script>
 <footer style="margin-top:1.5rem; font-size:.9rem; color:#555;">
-  The calculator assumes that the user is flying from a US airport. It is inspired by Nate Silver's
+  The calculator is calibrated for domestic flights in the US mainland. It is inspired by Nate Silver's
   <a href="https://www.natesilver.net/p/how-soon-should-you-arrive-at-the-airport" target="_blank">
     post</a> and vibe-coded with <a href="https://ollama.com/library/gpt-oss" target="_blank"> GPT-OSS</a>.
 </footer>

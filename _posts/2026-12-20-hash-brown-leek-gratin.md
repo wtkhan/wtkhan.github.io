@@ -13,22 +13,24 @@ Here's the solution: use frozen shredded hash browns. Before assembling the grat
 
 ## Ingredients
 
+- 3 bags or 90oz of frozen shredded hash brown potatoes
+- 120g butter, divided
 - 2 to 3 large leeks, chopped
-- 2 bags of frozen shredded hash brown potatoes
 - 100g flour
-- 100g butter
 - 500ml milk
-- 200g cheese like Gruyère or Gouda, grated
-- 1 bay leaf
 - 4g salt
 - 2g white pepper
+- 1 bay leaf
+- 200g cheese like Gruyère or Gouda, grated
+- 84g plain panko crumbs
 
 ## Steps
 
-- Dry out potatoes: Lay shredded potatoes in a thin layer in a baking sheet pan. You may need two pans depending on their size. Place potatoes in an oven preheated to 350F. Check on them periodically and remove if too many bits are drying and crisping. Stir occasionally. Expect this step to take at least 20 minutes.
-- In a frying pan, melt butter on medium heat. Add leeks and cook them until lightly browned.
-- Add in flour and toast it. Then add in milk in small increments and whisk mixture. 
-- Add in bay leaf. Cook the bechamel for 10 minutes.
-- Take bechamel off heat once cooked.
-- Assemble gratin: In a deep dish, alternate layers of potatoes, bechamel, and cheese. Optionally, reserve bulk of the cheese for the fan favorite gratin cheese crust.
-- Cover gratin with aluminum foil and bake at 350F for at least 30 minutes. Then, uncover gratin and bake for 20 minutes.
+1. Dry out potatoes: Lay shredded potatoes in a thin layer in a baking sheet pan. You may need two pans depending on their size. Place potatoes in an oven preheated to 350F. Check on them periodically and remove if too many bits are drying and crisping. Stir occasionally. Expect this step to take at least 50 minutes.
+2. In a frying pan, melt 100g butter on medium heat. Add leeks and cook them until they are beginning to brown.
+3. Add in flour and toast it. Then add in milk in small increments and whisk mixture. 
+4. Add in bay leaf. Cook the bechamel for at least 10 minutes.
+5. Take bechamel off heat once cooked.
+6. Melt the remaining 20g of butter in the microwave and mix in the panko crumbs.
+7. Assemble gratin: In a deep dish, alternate layers of potatoes, bechamel, and cheese. Optionally, reserve some of the cheese for the cheese crust. For the topping, spread the panko and butter mix.
+8. Cover gratin with aluminum foil and bake at 350F for at least 20 minutes. Then, uncover gratin and bake for 15 minutes.

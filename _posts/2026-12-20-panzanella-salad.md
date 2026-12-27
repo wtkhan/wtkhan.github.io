@@ -15,20 +15,21 @@ My recipe below steals [Kenji's Serious Eats](https://www.seriouseats.com/classi
 
 - 2lbs tomatoes, bite-sized chunks
 - 1 medium cucumber, sliced
-- 1 medium shallot, sliced in strips 
+- 1 medium shallot, sliced in strips
+- 4g salt
+- Half of a loaf of crusty, slightly stale bread, chopped in cubes
 - 1 tablespoon lemon juice
 - 1 tablespoon apple cider vinegar
 - 100ml EVOO
-- Half of a loaf of crusty, slightly stale bread, chopped in cubes
 - 30g Italian basil leaves, roughly torn towards the end of prep
-- 4g salt
 - 2g freshly cracked black pepper
 
 ## Steps
 
-- In a colander set over a bowl, salt the tomatoes and cucumber. Shake occasionally to drain the vegetables' water into the bowl. Leave them to cure for at least 15 minutes.
-- Bake the bread cubes at 350F for 15 minutes to warm them up and slightly toast them. 
-- Mix lemon juice, vinegar and the vegetable water to your taste. Make the dressing by whisking in the olive oil into the mixture. 
-- When the bread is ready, assemble salad. In a mixing bowl, add in the veggies and bread. Salt and pepper them. Toss the mixture with the dressing
-- Rest the mixture for at least 15 minutes
-- Before serving, tear up the basil leaves and mix them into the panzanella. You can do this ahead of time, the leaves lose their crunch a touch.
+1. In a colander set over a bowl, salt the tomatoes and cucumber. Shake occasionally to drain the vegetables' water into the bowl. Leave them to cure for at least 15 minutes.
+2. Bake the bread cubes at 350F for 10 minutes to warm them up. 
+3. Mix lemon juice, vinegar and the vegetable water to your taste. Make the dressing by whisking in the olive oil into the mixture. 
+4. When the bread is ready, assemble salad. In a mixing bowl, add in the veggies and bread. Salt and pepper them. Toss the mixture with the dressing. 
+5. Rest the mixture for at least 15 minutes. 
+6. Before serving, tear up the basil leaves and mix them into the panzanella. You can do this ahead of time, the leaves lose their crunch a touch.
+7. Salad continues to pickle and is best consumed within the same day.

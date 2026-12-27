@@ -10,6 +10,7 @@ I am always on the lookout for command-line tools that can get me from a raw dat
 Below I query a salary [spreadsheet](https://www.dol.gov/agencies/eta/foreign-labor/performance) for summary statistics for data science positions filled in the past quarter. I trust this data from the federal government more than job postings with wide ranges and self-reported surveys on Levels.FYI and elsewhere. The main flaw with relying on this data is that they only report base pay, which can be the smaller part of a total compensation package for some companies and positions
 
 Before DuckDB, I would have to use pandas's `read_excel()`, which takes a good bit of time parsing the text-heavy columns before loading the entire dataset into memory. DuckDB not only loads the data faster into memory, but I could have continued to query the spreadsheet itself without as much lag.
+
 ```sql
 -- Data is 2024Q4 filings
 .mode markdown

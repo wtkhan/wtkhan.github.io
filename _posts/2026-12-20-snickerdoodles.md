@@ -17,23 +17,23 @@ Recipe makes 16 cookies.
 
 - 1 stick/4oz/ 113g softened butter
 - 4oz/113g softened cream cheese
-- 270g superfine/powdered sugar
+- 270g sugar
 - 1 medium egg (room temperature)
-- 5g vanilla extract
+- 5g vanilla bean paste
 - 190g cup all-purpose flour
 - 2g baking powder
 - 30g white sugar for rolling
-- 10g ground cinnamon for rolling + 4g ground cinnamon in mix
+- 4g ground cinnamon in mix + 10g ground cinnamon for rolling
 
 ## Steps
 
-- Cream butter, cream cheese, and sugar
-- Mix in egg and vanilla
-- Use a spatula to fold in flour, 4g cinnamon and baking powder
-- Leave mixture to chill in fridge for at least an hour 
-- Scoop out 45g to 50g each. Roll them in cinnamon and sugar mix
-- Preheat oven to 350F
-- Arrange 12 balls per tray at a time
-- Bake for 12 mins. If the dough has been in the fridge for over an hour and placed immediately in the oven, you may need to go up to 15 minutes.
-- Remove promptly. They will be delicate; use an offset spatula to place them on a cooling rack
-- If mailing cookies, freeze them for at least two hours instead of cooling on a rack. This locks in the moisture for long delivery trips.
+1. Cream butter, cream cheese, and sugar
+2. Mix in egg and vanilla
+3. Use a spatula to fold in flour, 4g cinnamon and baking powder
+4. Leave mixture to chill in fridge for at least an hour 
+5. Scoop out 45g to 50g each. Roll them in cinnamon and sugar mix
+6. Preheat oven to 350F
+7. Arrange 12 balls per tray at a time
+8. Bake for 12 mins. If the dough has been in the fridge for over an hour and placed immediately in the oven, you may need to go up to 15 minutes.
+9. Remove promptly. Cookies will be delicate; use an offset spatula to place them on a cooling rack
+10. If mailing cookies, freeze them for at least two hours instead of cooling on a rack. This locks in the moisture for long delivery trips.
