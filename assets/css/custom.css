@@ -32,7 +32,7 @@ body,
    also drop Slate's dark text-shadow, which suits only a dark bg. */
 #project_title,
 #project_tagline {
-  color: #f7f9f9;
+  color: #3c3e3e;
   text-shadow: none;
 }
 
@@ -53,14 +53,14 @@ body,
   display: inline-flex;
   /* Previously the links were inline <a> elements separated only by a
      single whitespace character -- one space advance, 0.278em in
-     Helvetica/Helvetica Neue (~6px at 21.6px). Widened by 45%:
-     0.278em * 1.45 = 0.40em. Using a flex gap keeps the
+     Helvetica/Helvetica Neue (~6px at 21.6px). Widened by 300%:
+     0.278em * 3 = 0.834em. Using a flex gap keeps the
      links on one line and makes the spacing explicit/scalable. */
-  gap: 0.40em;
+  gap: 0.834em;
 }
 
 .site-page-links a {
-  color: #f7f9f9;
+  color: #3c3e3e;
   font-size: 21.6px;
   text-decoration: underline;
 }
