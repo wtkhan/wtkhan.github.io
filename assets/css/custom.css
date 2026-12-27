@@ -28,11 +28,11 @@ body,
 }
 
 /* Header text: darkened from Slate's white (for the old black header)
-   to #EBEFEE for legibility on the light-blue header;
+   for legibility on the light-blue header;
    also drop Slate's dark text-shadow, which suits only a dark bg. */
 #project_title,
 #project_tagline {
-  color: #EBEFEE;
+  color: #f7f9f9;
   text-shadow: none;
 }
 
@@ -60,7 +60,7 @@ body,
 }
 
 .site-page-links a {
-  color: #333333;
+  color: #f7f9f9;
   font-size: 21.6px;
   text-decoration: underline;
 }
