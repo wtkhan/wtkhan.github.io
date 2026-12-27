@@ -13,6 +13,29 @@ th,
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
+/* Background colors: header & footer #A0B9D7 (rgb 155,185,215);
+   body / main content area #EBEFEE (rgb 235,239,238).
+   The `background` shorthand is used for the wraps so it also
+   replaces Slate's dark linear-gradient on #header_wrap. */
+body,
+#main_content_wrap {
+  background: #EBEFEE;
+}
+
+#header_wrap,
+#footer_wrap {
+  background: #A0B9D7;
+}
+
+/* Header text: darkened from Slate's white (for the old black header)
+   to #333333 for legibility on the light-blue #A0B9D7 header;
+   also drop Slate's dark text-shadow, which suits only a dark bg. */
+#project_title,
+#project_tagline {
+  color: #333333;
+  text-shadow: none;
+}
+
 /* Site title link (non-home pages): identical to the title, no link styling */
 .site-title-link,
 .site-title-link:link,
@@ -37,7 +60,7 @@ th,
 }
 
 .site-page-links a {
-  color: #fff;
+  color: #333333;
   font-size: 21.6px;
   text-decoration: underline;
 }
