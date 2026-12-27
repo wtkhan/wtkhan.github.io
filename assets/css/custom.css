@@ -1,8 +1,4 @@
-/* Typography: Helvetica everywhere, on desktop as well as iOS.
-   Slate's stacks ('Myriad Pro', Calibri, 'Lucida Grande', ...) only
-   fall back to Helvetica where those fonts are absent (iOS); on macOS
-   they resolve to Myriad/Lucida instead. custom.css is loaded after
-   the theme's style.css in _layouts/default.html, so these rules
+/* custom.css is loaded after the theme's style.css in _layouts/default.html, so these rules
    override body, headings, and table headers. Code/pre keep Slate's
    monospace stack. Helvetica Neue first (macOS/iOS), then Helvetica,
    with Arial/sans-serif for platforms that have neither. */
@@ -32,7 +28,7 @@ body,
    also drop Slate's dark text-shadow, which suits only a dark bg. */
 #project_title,
 #project_tagline {
-  color: #3c3e3e;
+  color: #000000;
   text-shadow: none;
 }
 
