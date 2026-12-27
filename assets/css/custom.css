@@ -28,11 +28,11 @@ body,
 }
 
 /* Header text: darkened from Slate's white (for the old black header)
-   to #333333 for legibility on the light-blue #A0B9D7 header;
+   to #EBEFEE for legibility on the light-blue header;
    also drop Slate's dark text-shadow, which suits only a dark bg. */
 #project_title,
 #project_tagline {
-  color: #333333;
+  color: #EBEFEE;
   text-shadow: none;
 }
 
